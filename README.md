@@ -52,5 +52,4 @@
 
 ## Дополнительно
 
-- Плагин `ray-x/go.nvim` сейчас совместим только с веткой `master` `nvim-treesitter`; именно она указана в конфигурации. Для корректной работы Python, Rust и других LSP рекомендуется использовать ветку `main` upstream `nvim-treesitter`.
-- Деревья синтаксиса устанавливаются для Python, Go, Rust, Lua, Vim, Bash, HTML, CSS, JSON и SQL; автодобстановка форматирования включает Ruff для Python, rustfmt для Rust и prettier для JSON.
+- Деревья синтаксиса устанавливаются для Python, Go, Rust, Lua, Vim, Bash, HTML, CSS, JSON и SQL; автодоустановка форматирования включает Ruff для Python, rustfmt для Rust и prettier для JSON.
